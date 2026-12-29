@@ -86,7 +86,7 @@ Maintained by [VEHUN](https://vehun.com) — public-record verification of Chine
 python -m unittest -v test_core
 ```
 
-12 tests, including a real registration entry (`91330100716105852F`) whose check character the implementation has to reproduce. All 12 pass against Python 3.14 on Windows and on the Linux box this README was last checked from.
+12 tests, including a real registration entry (`91330100716105852F`) whose check character the implementation has to reproduce. All 12 pass (`py -3 -m unittest -v test_core`, Python 3.14.10, Windows, 2026-12-29).
 
 ## Licence
 
