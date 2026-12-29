@@ -53,8 +53,18 @@ The same file works in the browser — no build step, no dependencies.
 
 ## Install
 
+Not on PyPI, so install from the repository itself:
+
 ```
-pip install uscc-validator          # from source: pip install .
+pip install git+https://github.com/Vinsonsu1990/uscc-validator.git
+```
+
+From a clone, the same thing locally:
+
+```
+git clone https://github.com/Vinsonsu1990/uscc-validator.git
+cd uscc-validator
+pip install .
 ```
 
 Nothing to configure, and no network call — the library never contacts a registry.
@@ -76,7 +86,7 @@ Maintained by [VEHUN](https://vehun.com) — public-record verification of Chine
 python -m unittest -v test_core
 ```
 
-12 tests, including a real registration entry (`91330100716105852F`) whose check character the implementation has to reproduce.
+12 tests, including a real registration entry (`91330100716105852F`) whose check character the implementation has to reproduce. All 12 pass against Python 3.14 on Windows and on the Linux box this README was last checked from.
 
 ## Licence
 
